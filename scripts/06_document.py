@@ -399,7 +399,7 @@ ds = f"""# Datasheet - {TITLE} v{V}
 
 **Gap addressed.** Survey and interview studies in this area use small samples and researcher-prompted recall. This corpus offers unprompted, naturally occurring accounts at larger scale, across many games and four platforms.
 
-**Creators and funding.** Created and maintained by Devan Walton, working with an AI coding assistant. No external funding is recorded.
+**Creators and funding.** Created and maintained by Devan Walton (ORCID https://orcid.org/0009-0009-4905-7976), working with an AI coding assistant. No external funding is recorded.
 
 ## Composition
 
@@ -571,7 +571,7 @@ Every stage is cached and resumable. Search results change over time, so a fresh
 
 Walton, D. ({S['generated_at'][:4]}). *{TITLE}: {SUB}* (Version {V}) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25077402
 
-That DOI is for version {V}. The DOI https://doi.org/10.5281/zenodo.25077401 always resolves to the latest version. Machine-readable citation: `CITATION.cff`.
+That DOI is for version {V}. The DOI https://doi.org/10.5281/zenodo.25077401 always resolves to the latest version. Author ORCID: https://orcid.org/0009-0009-4905-7976. Machine-readable citation: `CITATION.cff`.
 """
 (ROOT / "README.md").write_text(readme, encoding="utf-8")
 (RELEASE / "README.md").write_text(

@@ -8,7 +8,7 @@
 
 **Gap addressed.** Survey and interview studies in this area use small samples and researcher-prompted recall. This corpus offers unprompted, naturally occurring accounts at larger scale, across many games and four platforms.
 
-**Creators and funding.** Created and maintained by Devan Walton, working with an AI coding assistant. No external funding is recorded.
+**Creators and funding.** Created and maintained by Devan Walton (ORCID https://orcid.org/0009-0009-4905-7976), working with an AI coding assistant. No external funding is recorded.
 
 ## Composition
 

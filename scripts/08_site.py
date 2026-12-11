@@ -13,6 +13,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 OWNER, REPO = "devanwaltonai-blip", "learning-from-play-corpus"
 AUTHOR, AUTHOR_CITE = "Devan Walton", "Walton, D."
+ORCID = "0009-0009-4905-7976"
 DOI = "10.5281/zenodo.25077402"  # set once the Zenodo record exists, e.g. "10.5281/zenodo.1234567"
 GH = f"https://github.com/{OWNER}/{REPO}"
 SITE = f"https://{OWNER}.github.io/{REPO}/"
@@ -147,7 +148,7 @@ rel = table(["Check", "Result"], [
 doi_url = f"https://doi.org/{DOI}" if DOI else GH
 cite = (f"{AUTHOR_CITE} ({YEAR}). Learning from Play (LfP) Corpus: Player self-reports of learning about history, mythology and culture from video games "
         f"(Version {V}) [Data set]. {'Zenodo. ' if DOI else ''}{doi_url}")
-bibtex = (f"@dataset{{walton{YEAR}lfp,\n  author    = {{Walton, Devan}},\n  title     = {{Learning from Play (LfP) Corpus: Player self-reports of learning about history, mythology and culture from video games}},\n"
+bibtex = (f"@dataset{{walton{YEAR}lfp,\n  author    = {{Walton, Devan}},\n  orcid     = {{{ORCID}}},\n  title     = {{Learning from Play (LfP) Corpus: Player self-reports of learning about history, mythology and culture from video games}},\n"
           f"  year      = {{{YEAR}}},\n  version   = {{{V}}},\n" + (f"  publisher = {{Zenodo}},\n  doi       = {{{DOI}}},\n" if DOI else "") + f"  url       = {{{doi_url}}}\n}}")
 doi_badge = f'<a class="doi" href="{doi_url}">DOI {DOI}</a>' if DOI else ""
 
@@ -244,6 +245,7 @@ page = f"""<!doctype html>
 <title>Learning from Play Corpus: what players say games taught them about history and myth</title>
 <meta name="description" content="An open corpus of {N:,} public posts in which players describe learning about history, mythology and culture from video games, coded by three independent models.">
 <meta name="author" content="{AUTHOR}">
+<link rel="author" href="https://orcid.org/{ORCID}">
 <meta property="og:title" content="Learning from Play Corpus">
 <meta property="og:description" content="{N:,} first-hand accounts of learning history and myth from video games, with codes, figures and open data.">
 <meta property="og:image" content="{SITE}assets/img/greece.jpg">
@@ -259,7 +261,7 @@ page = f"""<!doctype html>
 <p class="kicker">Open research corpus · Version {V}</p>
 <h1>What players say games taught them about <em>history and myth</em></h1>
 <p class="lede">{N:,} public posts from Reddit, YouTube, X and TikTok in which players describe learning about real history, mythology or culture from a video game, or being prepared by one for later learning. Each is coded for what was learned, which game is credited, and how firmly the text supports the claim.</p>
-<p class="byline">By <b>{AUTHOR}</b> · {S['generated_at'][:4]}{doi_badge}</p>
+<p class="byline">By <b>{AUTHOR}</b> · <a href="https://orcid.org/{ORCID}">ORCID {ORCID}</a> · {S['generated_at'][:4]}{doi_badge}</p>
 <div class="btns"><a class="btn solid" href="release/full/{STEM}_full.csv">Download the corpus · {size(f"release/full/{STEM}_full.csv")}</a><a class="btn" href="#findings">See the findings</a><a class="btn" href="{GH}/blob/main/docs/CODEBOOK.md">Codebook</a></div>
 </div>
 <figure class="heroimg"><img src="assets/img/greece.jpg" alt="Achilles and Ajax playing a board game, on a black-figure amphora by Exekias"><figcaption>Two heroes at a board game. Achilles and Ajax on an amphora by Exekias, about 530 BC. <a href="{e(CR['greece']['source'])}">Wikimedia Commons</a>, public domain.</figcaption></figure>
@@ -322,6 +324,7 @@ school.games.str.split("|").explode().value_counts().head()</pre>
 
 <section id="cite"><div class="wrap">{head(7, "Cite", "How to cite the corpus")}
 <p class="citeblock">{e(cite)}</p>
+<p class="note" style="margin-top:14px">Author ORCID: <a href="https://orcid.org/{ORCID}">https://orcid.org/{ORCID}</a></p>
 <details><summary>BibTeX</summary><pre>{e(bibtex)}</pre></details>
 <p class="note" style="margin-top:22px">Codes, paraphrases, figures and documentation are licensed CC BY 4.0, and the scripts MIT. The text of each post remains the work of its author.</p>
 </div></section>

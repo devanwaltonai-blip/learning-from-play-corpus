@@ -8,6 +8,7 @@ date-released: "2026-12-10"
 authors:
   - family-names: "Walton"
     given-names: "Devan"
+    orcid: "https://orcid.org/0009-0009-4905-7976"
 repository-code: "https://github.com/devanwaltonai-blip/learning-from-play-corpus"
 url: "https://devanwaltonai-blip.github.io/learning-from-play-corpus/"
 license: CC-BY-4.0

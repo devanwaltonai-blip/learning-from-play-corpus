@@ -180,4 +180,4 @@ Every stage is cached and resumable. Search results change over time, so a fresh
 
 Walton, D. (2026). *Learning from Play (LfP) Corpus: Player self-reports of learning about history, mythology and culture from video games* (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25077402
 
-That DOI is for version 1.0. The DOI https://doi.org/10.5281/zenodo.25077401 always resolves to the latest version. Machine-readable citation: `CITATION.cff`.
+That DOI is for version 1.0. The DOI https://doi.org/10.5281/zenodo.25077401 always resolves to the latest version. Author ORCID: https://orcid.org/0009-0009-4905-7976. Machine-readable citation: `CITATION.cff`.

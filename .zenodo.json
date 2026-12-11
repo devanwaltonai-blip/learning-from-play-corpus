@@ -4,7 +4,8 @@
  "description": "<p>The Learning from Play (LfP) Corpus gathers 6,638 public posts from Reddit, YouTube, X and TikTok in which players describe learning about real history, mythology or culture from a video game, or being prepared by one for later learning. Each item is coded for evidence type, learning dimensions, games credited, game features credited, follow-up actions, transfer settings, links to formal education, life stage at play, stance on accuracy and more.</p><p>Codes were assigned by three independent language models from three developers (inclusion and labels by agreement of at least two), then checked by three model verifiers. No human coder has validated the codes. The corpus was assembled by keyword search and does not estimate how common learning from games is.</p><p>Two tiers are included: a codes-only tier with paraphrases, and a full-text tier with de-identified verbatim text released under terms of use (research and teaching, no re-identification, no verbatim quotation). See docs/ETHICS_AND_GOVERNANCE.md. The text of each post remains the work of its author.</p>",
  "creators": [
   {
-   "name": "Walton, Devan"
+   "name": "Walton, Devan",
+   "orcid": "0009-0009-4905-7976"
   }
  ],
  "access_right": "open",
