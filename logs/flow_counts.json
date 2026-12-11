@@ -1,0 +1,37 @@
+{
+  "flow": {
+    "retrieved_unique_items": 184774,
+    "excluded_no_lexical_signal": 134338,
+    "excluded_no_game_reference": 4373,
+    "candidates_to_model_screen": 26210,
+    "excluded_duplicate_text": 1237,
+    "excluded_too_short": 16669,
+    "excluded_bot": 186,
+    "excluded_deleted_or_empty": 1761
+  },
+  "retrieved_by_platform": {
+    "reddit": 86566,
+    "youtube": 81088,
+    "tiktok": 12173,
+    "x": 4947
+  },
+  "candidates_by_platform": {
+    "reddit": 15239,
+    "youtube": 6556,
+    "tiktok": 806,
+    "x": 3609
+  },
+  "candidates_by_type": {
+    "reddit:post": 2018,
+    "reddit:comment": 13221,
+    "youtube:comment": 6556,
+    "tiktok:video_caption": 302,
+    "tiktok:comment": 504,
+    "x:tweet": 3609
+  },
+  "candidates_by_basis": {
+    "lexical": 19801,
+    "prompt_thread_answer": 6409
+  },
+  "generated_at": "2026-12-10T23:32:51Z"
+}

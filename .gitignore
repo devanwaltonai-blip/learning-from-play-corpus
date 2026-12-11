@@ -1,0 +1,12 @@
+.env
+.env.*
+.secrets/
+.venv/
+private/
+data/
+logs/*
+!logs/reliability.json
+!logs/dataset_summary.json
+!logs/flow_counts.json
+__pycache__/
+.claude/

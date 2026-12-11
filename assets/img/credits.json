@@ -1,0 +1,74 @@
+{
+ "greece": {
+  "commons_title": "File:Akhilleus Aias MGEt 16757.jpg",
+  "artist": "Exekias",
+  "date": "circa 530 BC",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Akhilleus_Aias_MGEt_16757.jpg",
+  "thumb_width": 1100,
+  "thumb_height": 731
+ },
+ "norse": {
+  "commons_title": "File:Mårten Eskil Winge - Tor's Fight with the Giants - Google Art Project.jpg",
+  "artist": "Mårten Eskil Winge",
+  "date": "1872",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:M%C3%A5rten_Eskil_Winge_-_Tor%27s_Fight_with_the_Giants_-_Google_Art_Project.jpg",
+  "thumb_width": 1100,
+  "thumb_height": 1591
+ },
+ "medieval": {
+  "commons_title": "File:Bayeux Tapestry scene57 Harold death.jpg",
+  "artist": "Myrabella",
+  "date": "1070s",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene57_Harold_death.jpg",
+  "thumb_width": 1100,
+  "thumb_height": 958
+ },
+ "world": {
+  "commons_title": "File:Theatrum Orbis Terrarum, by Abraham Ortelius, World, 1572.jpg",
+  "artist": "Abraham Ortelius",
+  "date": "1572",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Theatrum_Orbis_Terrarum,_by_Abraham_Ortelius,_World,_1572.jpg",
+  "thumb_width": 1100,
+  "thumb_height": 749
+ },
+ "wukong": {
+  "commons_title": "File:Tsukioka Yoshitoshi (c. 1885–90) Tsuki hyaku shi - Tamausagi songokū-.jpg",
+  "artist": "Tsukioka Yoshitoshi",
+  "date": "1880s",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tsukioka_Yoshitoshi_(c._1885%E2%80%9390)_Tsuki_hyaku_shi_-_Tamausagi_songok%C5%AB-.jpg",
+  "thumb_width": 1100,
+  "thumb_height": 1595
+ },
+ "japan": {
+  "commons_title": "File:Mōko Shūrai Ekotoba.jpg",
+  "artist": "Author unknown. Illustration rolls were ordered by Takezaki Suenaga himself.",
+  "date": "circa 1293",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:M%C5%8Dko_Sh%C5%ABrai_Ekotoba.jpg",
+  "thumb_width": 1100,
+  "thumb_height": 368
+ },
+ "three_kingdoms": {
+  "commons_title": "File:Peach garden ceremony.jpg",
+  "artist": "Anonymous Unknown author",
+  "date": "1591",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Peach_garden_ceremony.jpg",
+  "thumb_width": 1100,
+  "thumb_height": 901
+ },
+ "egypt": {
+  "commons_title": "File:Louis Haghe - Egypt and Nubia, Volume I- The Great Sphinx, Pyramids of Gezeeh - 2012.181 - Cleveland Museum of Art.tif",
+  "artist": "Louis Haghe",
+  "date": "1846",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Louis_Haghe_-_Egypt_and_Nubia,_Volume_I-_The_Great_Sphinx,_Pyramids_of_Gezeeh_-_2012.181_-_Cleveland_Museum_of_Art.tif",
+  "thumb_width": 1100,
+  "thumb_height": 749
+ }
+}

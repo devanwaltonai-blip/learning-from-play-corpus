@@ -1,0 +1,257 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-11T03:00:39Z",
+  "n_candidates": 26210,
+  "stage_counts": {
+    "excluded_at_coding": 5676,
+    "included": 6638,
+    "screened_out": 13014,
+    "excluded_at_verification": 695,
+    "removed_possible_minor": 144,
+    "excluded_combined_dissent": 43
+  },
+  "n_released_items": 6638,
+  "release_drops": {
+    "possible_minor_removed": 144,
+    "paraphrase_withheld_overlap": 90,
+    "full_text_withheld_pii": 40
+  },
+  "n_unique_authors": 5793,
+  "n_unique_threads": 2549,
+  "by_platform": {
+    "reddit": 4376,
+    "youtube": 1125,
+    "tiktok": 128,
+    "x": 1009
+  },
+  "by_item_type": {
+    "reddit:post": 435,
+    "reddit:comment": 3941,
+    "youtube:comment": 1125,
+    "tiktok:video_caption": 20,
+    "tiktok:comment": 108,
+    "x:tweet": 1009
+  },
+  "by_year": {
+    "2009": 1,
+    "2010": 23,
+    "2011": 68,
+    "2012": 56,
+    "2013": 81,
+    "2014": 96,
+    "2015": 146,
+    "2016": 240,
+    "2017": 228,
+    "2018": 360,
+    "2019": 545,
+    "2020": 488,
+    "2021": 503,
+    "2022": 648,
+    "2023": 563,
+    "2024": 919,
+    "2025": 780,
+    "2026": 842
+  },
+  "by_inclusion_basis": {
+    "three_coders_agree": 5464,
+    "two_of_three_coders": 1174
+  },
+  "jev": {
+    "n_with_judgement": 6638,
+    "p_include_ge_0.5": 5878,
+    "p_include_ge_0.8": 4787,
+    "p_include_lt_0.2": 205,
+    "all_three_coders_and_p_ge_0.5": 5214
+  },
+  "by_n_including_coders": {
+    "3": 5464,
+    "2": 1174
+  },
+  "evidence_type": {
+    "explicit_game_effect": 4799,
+    "accuracy_evaluation": 758,
+    "prior_interest_or_knowledge": 590,
+    "context_dependent_effect": 491
+  },
+  "evidence_type_basis": {
+    "three_verifiers_agree": 4342,
+    "two_of_three_verifiers": 1960,
+    "verifiers_differ_most_cautious_label": 336
+  },
+  "learning_dimensions": {
+    "knowledge_acquisition": 3896,
+    "interest_curiosity": 2914,
+    "information_seeking": 1329,
+    "critical_reflection_on_accuracy": 1326,
+    "formal_education_link": 987,
+    "identity_life_trajectory": 786,
+    "preparation_for_future_learning": 594,
+    "perspective_appreciation_shift": 424,
+    "emotional_connection": 196,
+    "misconception": 107,
+    "skepticism_or_no_learning": 99
+  },
+  "learning_dimensions_any": {
+    "knowledge_acquisition": 4849,
+    "interest_curiosity": 3801,
+    "critical_reflection_on_accuracy": 1866,
+    "information_seeking": 1838,
+    "formal_education_link": 1408,
+    "identity_life_trajectory": 1357,
+    "preparation_for_future_learning": 1032,
+    "perspective_appreciation_shift": 885,
+    "emotional_connection": 522,
+    "skepticism_or_no_learning": 331,
+    "misconception": 224
+  },
+  "content_domains": {
+    "history_events_periods": 4550,
+    "mythology_religion": 1192,
+    "geography": 1054,
+    "historical_figures": 951,
+    "politics_economics": 606,
+    "military_technology": 513,
+    "daily_life_material_culture": 427,
+    "literature_folklore": 421,
+    "art_architecture": 411,
+    "language": 230,
+    "other": 69
+  },
+  "cultures": {
+    "medieval_europe": 1277,
+    "greek": 754,
+    "renaissance_early_modern_europe": 576,
+    "chinese": 494,
+    "japanese": 431,
+    "american_us": 417,
+    "norse": 385,
+    "roman": 374,
+    "world_war_2": 358,
+    "other": 355,
+    "egyptian": 352,
+    "islamic_world": 219,
+    "world_war_1": 146,
+    "modern_19th_century": 128,
+    "indian_hindu": 120,
+    "mesoamerican_south_american": 89,
+    "african": 81,
+    "celtic": 60,
+    "indigenous": 52,
+    "slavic": 43,
+    "near_east_mesopotamian": 41,
+    "cold_war_contemporary": 37
+  },
+  "games_top40": {
+    "Assassin's Creed (series)": 1436,
+    "Europa Universalis": 783,
+    "Age of Empires": 551,
+    "Crusader Kings": 538,
+    "Sid Meier's Civilization": 462,
+    "Total War (series)": 421,
+    "God of War": 323,
+    "Assassin's Creed Odyssey": 315,
+    "Paradox grand strategy (unspecified)": 311,
+    "Hearts of Iron": 297,
+    "Assassin's Creed Origins": 250,
+    "Dynasty Warriors / Three Kingdoms": 197,
+    "Fate/Grand Order": 190,
+    "Age of Mythology": 181,
+    "Kingdom Come: Deliverance": 169,
+    "Assassin's Creed III / Unity": 157,
+    "Black Myth: Wukong": 148,
+    "Red Dead Redemption": 140,
+    "Valiant Hearts / Battlefield 1": 139,
+    "Assassin's Creed Valhalla": 139,
+    "Assassin's Creed II / Ezio trilogy": 131,
+    "Smite": 128,
+    "Victoria (Paradox)": 126,
+    "Ghost of Tsushima": 106,
+    "Nioh / Sekiro": 100,
+    "Hades": 93,
+    "Assassin's Creed Discovery Tour": 79,
+    "Carmen Sandiego / edutainment": 74,
+    "World of Tanks / War Thunder": 66,
+    "Persona / Shin Megami Tensei": 48,
+    "Elden Ring / Skyrim (myth-inspired)": 46,
+    "Pentiment": 44,
+    "Call of Duty / Medal of Honor (WWII)": 42,
+    "The Witcher": 40,
+    "Pharaoh / Caesar / Anno city-builders": 37,
+    "Rise of the Ronin / Like a Dragon: Ishin": 31,
+    "Genshin Impact": 28,
+    "Okami": 26,
+    "The Oregon Trail": 20,
+    "Jotun / Valheim": 15
+  },
+  "game_features_credited": {
+    "gameplay_systems": 1384,
+    "narrative_story": 1068,
+    "world_exploration": 711,
+    "characters": 701,
+    "codex_encyclopedia": 402,
+    "audiovisual_art_music": 223,
+    "paratexts_community": 130
+  },
+  "followup_actions": {
+    "online_search_wiki": 797,
+    "books_primary_sources": 633,
+    "videos_documentaries_podcasts": 315,
+    "discussion_with_others": 142,
+    "travel_museum_heritage": 132,
+    "formal_course_or_degree": 123,
+    "other_games_media": 116,
+    "creative_or_hobby": 81
+  },
+  "transfer_settings": {
+    "school_class": 677,
+    "higher_education": 256,
+    "exam_or_quiz": 192,
+    "reading_or_media": 153,
+    "conversation_social": 147,
+    "travel_or_museum": 144,
+    "work_career": 62
+  },
+  "formal_education_outcome": {
+    "none": 5505,
+    "helped_in_class_or_exam": 645,
+    "other": 217,
+    "chose_course_or_major": 140,
+    "teacher_used_game": 84,
+    "career": 47
+  },
+  "life_stage_at_play": {
+    "unspecified": 5182,
+    "adulthood": 649,
+    "childhood": 523,
+    "adolescence": 284
+  },
+  "accuracy_stance": {
+    "not_addressed": 4753,
+    "aware_of_inaccuracy_still_values": 775,
+    "accepts_as_accurate": 518,
+    "critical_misleading": 336,
+    "fact_checked_independently": 256
+  },
+  "valence": {
+    "positive": 5862,
+    "mixed": 490,
+    "negative": 173,
+    "neutral": 113
+  },
+  "speaker_role": {
+    "player": 6219,
+    "other": 261,
+    "observer_parent_or_peer": 86,
+    "educator": 72
+  },
+  "framework_themes": {
+    "T3_exploration_beyond_game": 1662,
+    "T5_entertainment_vs_authenticity": 1141,
+    "T1_narrative_immersion": 529,
+    "T4_cognitive_shift_cultural_reflection": 324,
+    "T2_emotional_attachment_humanization": 152
+  },
+  "median_words": 47,
+  "pii_flagged": 40,
+  "ironic": 264
+}

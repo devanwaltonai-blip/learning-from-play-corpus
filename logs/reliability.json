@@ -1,0 +1,1075 @@
+{
+  "n_coded_by_A_and_B": 13196,
+  "n_triple_coded": 13196,
+  "inclusion": {
+    "fleiss_kappa": 0.634,
+    "mean_pairwise_kappa": 0.637,
+    "pairwise": {
+      "A_B": {
+        "percent_agreement": 0.835,
+        "kappa": 0.652
+      },
+      "A_C": {
+        "percent_agreement": 0.797,
+        "kappa": 0.596
+      },
+      "B_C": {
+        "percent_agreement": 0.831,
+        "kappa": 0.664
+      }
+    },
+    "all_three_agree": 0.731,
+    "include_rate": {
+      "A": 0.61,
+      "B": 0.618,
+      "C": 0.485
+    },
+    "votes_to_include": {
+      "3": 5772,
+      "2": 1748,
+      "1": 1800,
+      "0": 3876
+    },
+    "agreement_with_majority": {
+      "A": 0.901,
+      "B": 0.934,
+      "C": 0.896
+    },
+    "third_coder_missing": 0
+  },
+  "n_all_three_included": 5772,
+  "multi_label": {
+    "dims": {
+      "mean_pairwise_jaccard": 0.698,
+      "labels": {
+        "knowledge_acquisition": {
+          "fleiss_kappa": 0.641,
+          "mean_pairwise_kappa": 0.642,
+          "kappa_A_B": 0.637,
+          "kappa_A_C": 0.606,
+          "kappa_B_C": 0.682,
+          "prevalence_A": 0.647,
+          "prevalence_B": 0.633,
+          "prevalence_C": 0.593,
+          "all_three_agree": 0.748
+        },
+        "interest_curiosity": {
+          "fleiss_kappa": 0.669,
+          "mean_pairwise_kappa": 0.672,
+          "kappa_A_B": 0.615,
+          "kappa_A_C": 0.699,
+          "kappa_B_C": 0.702,
+          "prevalence_A": 0.396,
+          "prevalence_B": 0.55,
+          "prevalence_C": 0.455,
+          "all_three_agree": 0.753
+        },
+        "information_seeking": {
+          "fleiss_kappa": 0.749,
+          "mean_pairwise_kappa": 0.749,
+          "kappa_A_B": 0.771,
+          "kappa_A_C": 0.729,
+          "kappa_B_C": 0.748,
+          "prevalence_A": 0.202,
+          "prevalence_B": 0.224,
+          "prevalence_C": 0.255,
+          "all_three_agree": 0.868
+        },
+        "formal_education_link": {
+          "fleiss_kappa": 0.726,
+          "mean_pairwise_kappa": 0.726,
+          "kappa_A_B": 0.711,
+          "kappa_A_C": 0.716,
+          "kappa_B_C": 0.75,
+          "prevalence_A": 0.163,
+          "prevalence_B": 0.173,
+          "prevalence_C": 0.208,
+          "all_three_agree": 0.878
+        },
+        "preparation_for_future_learning": {
+          "fleiss_kappa": 0.563,
+          "mean_pairwise_kappa": 0.56,
+          "kappa_A_B": 0.495,
+          "kappa_A_C": 0.524,
+          "kappa_B_C": 0.66,
+          "prevalence_A": 0.086,
+          "prevalence_B": 0.138,
+          "prevalence_C": 0.115,
+          "all_three_agree": 0.869
+        },
+        "critical_reflection_on_accuracy": {
+          "fleiss_kappa": 0.709,
+          "mean_pairwise_kappa": 0.709,
+          "kappa_A_B": 0.705,
+          "kappa_A_C": 0.664,
+          "kappa_B_C": 0.758,
+          "prevalence_A": 0.165,
+          "prevalence_B": 0.166,
+          "prevalence_C": 0.2,
+          "all_three_agree": 0.873
+        },
+        "misconception": {
+          "fleiss_kappa": 0.517,
+          "mean_pairwise_kappa": 0.511,
+          "kappa_A_B": 0.509,
+          "kappa_A_C": 0.421,
+          "kappa_B_C": 0.604,
+          "prevalence_A": 0.012,
+          "prevalence_B": 0.02,
+          "prevalence_C": 0.029,
+          "all_three_agree": 0.971
+        },
+        "emotional_connection": {
+          "fleiss_kappa": 0.433,
+          "mean_pairwise_kappa": 0.431,
+          "kappa_A_B": 0.423,
+          "kappa_A_C": 0.35,
+          "kappa_B_C": 0.521,
+          "prevalence_A": 0.029,
+          "prevalence_B": 0.036,
+          "prevalence_C": 0.066,
+          "all_three_agree": 0.929
+        },
+        "perspective_appreciation_shift": {
+          "fleiss_kappa": 0.506,
+          "mean_pairwise_kappa": 0.509,
+          "kappa_A_B": 0.479,
+          "kappa_A_C": 0.461,
+          "kappa_B_C": 0.586,
+          "prevalence_A": 0.09,
+          "prevalence_B": 0.077,
+          "prevalence_C": 0.071,
+          "all_three_agree": 0.892
+        },
+        "identity_life_trajectory": {
+          "fleiss_kappa": 0.629,
+          "mean_pairwise_kappa": 0.629,
+          "kappa_A_B": 0.618,
+          "kappa_A_C": 0.603,
+          "kappa_B_C": 0.667,
+          "prevalence_A": 0.139,
+          "prevalence_B": 0.153,
+          "prevalence_C": 0.136,
+          "all_three_agree": 0.864
+        },
+        "skepticism_or_no_learning": {
+          "fleiss_kappa": 0.405,
+          "mean_pairwise_kappa": 0.41,
+          "kappa_A_B": 0.439,
+          "kappa_A_C": 0.371,
+          "kappa_B_C": 0.42,
+          "prevalence_A": 0.021,
+          "prevalence_B": 0.016,
+          "prevalence_C": 0.037,
+          "all_three_agree": 0.957
+        }
+      }
+    },
+    "domain": {
+      "mean_pairwise_jaccard": 0.794,
+      "labels": {
+        "history_events_periods": {
+          "fleiss_kappa": 0.772,
+          "mean_pairwise_kappa": 0.773,
+          "kappa_A_B": 0.738,
+          "kappa_A_C": 0.788,
+          "kappa_B_C": 0.792,
+          "prevalence_A": 0.734,
+          "prevalence_B": 0.684,
+          "prevalence_C": 0.705,
+          "all_three_agree": 0.859
+        },
+        "historical_figures": {
+          "fleiss_kappa": 0.741,
+          "mean_pairwise_kappa": 0.74,
+          "kappa_A_B": 0.688,
+          "kappa_A_C": 0.713,
+          "kappa_B_C": 0.819,
+          "prevalence_A": 0.137,
+          "prevalence_B": 0.171,
+          "prevalence_C": 0.152,
+          "all_three_agree": 0.899
+        },
+        "mythology_religion": {
+          "fleiss_kappa": 0.867,
+          "mean_pairwise_kappa": 0.867,
+          "kappa_A_B": 0.867,
+          "kappa_A_C": 0.857,
+          "kappa_B_C": 0.877,
+          "prevalence_A": 0.175,
+          "prevalence_B": 0.177,
+          "prevalence_C": 0.189,
+          "all_three_agree": 0.941
+        },
+        "literature_folklore": {
+          "fleiss_kappa": 0.739,
+          "mean_pairwise_kappa": 0.74,
+          "kappa_A_B": 0.71,
+          "kappa_A_C": 0.753,
+          "kappa_B_C": 0.757,
+          "prevalence_A": 0.06,
+          "prevalence_B": 0.081,
+          "prevalence_C": 0.064,
+          "all_three_agree": 0.95
+        },
+        "geography": {
+          "fleiss_kappa": 0.788,
+          "mean_pairwise_kappa": 0.788,
+          "kappa_A_B": 0.779,
+          "kappa_A_C": 0.77,
+          "kappa_B_C": 0.815,
+          "prevalence_A": 0.176,
+          "prevalence_B": 0.189,
+          "prevalence_C": 0.185,
+          "all_three_agree": 0.905
+        },
+        "language": {
+          "fleiss_kappa": 0.793,
+          "mean_pairwise_kappa": 0.794,
+          "kappa_A_B": 0.794,
+          "kappa_A_C": 0.759,
+          "kappa_B_C": 0.828,
+          "prevalence_A": 0.036,
+          "prevalence_B": 0.036,
+          "prevalence_C": 0.042,
+          "all_three_agree": 0.977
+        },
+        "art_architecture": {
+          "fleiss_kappa": 0.736,
+          "mean_pairwise_kappa": 0.735,
+          "kappa_A_B": 0.705,
+          "kappa_A_C": 0.731,
+          "kappa_B_C": 0.77,
+          "prevalence_A": 0.053,
+          "prevalence_B": 0.075,
+          "prevalence_C": 0.062,
+          "all_three_agree": 0.953
+        },
+        "daily_life_material_culture": {
+          "fleiss_kappa": 0.526,
+          "mean_pairwise_kappa": 0.529,
+          "kappa_A_B": 0.442,
+          "kappa_A_C": 0.577,
+          "kappa_B_C": 0.567,
+          "prevalence_A": 0.107,
+          "prevalence_B": 0.046,
+          "prevalence_C": 0.073,
+          "all_three_agree": 0.901
+        },
+        "military_technology": {
+          "fleiss_kappa": 0.694,
+          "mean_pairwise_kappa": 0.689,
+          "kappa_A_B": 0.634,
+          "kappa_A_C": 0.666,
+          "kappa_B_C": 0.768,
+          "prevalence_A": 0.053,
+          "prevalence_B": 0.094,
+          "prevalence_C": 0.084,
+          "all_three_agree": 0.935
+        },
+        "politics_economics": {
+          "fleiss_kappa": 0.623,
+          "mean_pairwise_kappa": 0.619,
+          "kappa_A_B": 0.56,
+          "kappa_A_C": 0.595,
+          "kappa_B_C": 0.703,
+          "prevalence_A": 0.077,
+          "prevalence_B": 0.113,
+          "prevalence_C": 0.108,
+          "all_three_agree": 0.899
+        },
+        "other": {
+          "fleiss_kappa": 0.211,
+          "mean_pairwise_kappa": 0.223,
+          "kappa_A_B": 0.172,
+          "kappa_A_C": 0.227,
+          "kappa_B_C": 0.269,
+          "prevalence_A": 0.04,
+          "prevalence_B": 0.018,
+          "prevalence_C": 0.012,
+          "all_three_agree": 0.946
+        }
+      }
+    },
+    "cultures": {
+      "mean_pairwise_jaccard": 0.671,
+      "labels": {
+        "norse": {
+          "fleiss_kappa": 0.854,
+          "mean_pairwise_kappa": 0.855,
+          "kappa_A_B": 0.891,
+          "kappa_A_C": 0.819,
+          "kappa_B_C": 0.854,
+          "prevalence_A": 0.054,
+          "prevalence_B": 0.055,
+          "prevalence_C": 0.063,
+          "all_three_agree": 0.976
+        },
+        "greek": {
+          "fleiss_kappa": 0.84,
+          "mean_pairwise_kappa": 0.841,
+          "kappa_A_B": 0.838,
+          "kappa_A_C": 0.805,
+          "kappa_B_C": 0.88,
+          "prevalence_A": 0.116,
+          "prevalence_B": 0.112,
+          "prevalence_C": 0.112,
+          "all_three_agree": 0.952
+        },
+        "roman": {
+          "fleiss_kappa": 0.734,
+          "mean_pairwise_kappa": 0.735,
+          "kappa_A_B": 0.721,
+          "kappa_A_C": 0.702,
+          "kappa_B_C": 0.783,
+          "prevalence_A": 0.07,
+          "prevalence_B": 0.06,
+          "prevalence_C": 0.051,
+          "all_three_agree": 0.955
+        },
+        "egyptian": {
+          "fleiss_kappa": 0.774,
+          "mean_pairwise_kappa": 0.777,
+          "kappa_A_B": 0.76,
+          "kappa_A_C": 0.712,
+          "kappa_B_C": 0.859,
+          "prevalence_A": 0.064,
+          "prevalence_B": 0.051,
+          "prevalence_C": 0.058,
+          "all_three_agree": 0.963
+        },
+        "chinese": {
+          "fleiss_kappa": 0.9,
+          "mean_pairwise_kappa": 0.9,
+          "kappa_A_B": 0.891,
+          "kappa_A_C": 0.891,
+          "kappa_B_C": 0.917,
+          "prevalence_A": 0.069,
+          "prevalence_B": 0.077,
+          "prevalence_C": 0.075,
+          "all_three_agree": 0.98
+        },
+        "japanese": {
+          "fleiss_kappa": 0.894,
+          "mean_pairwise_kappa": 0.894,
+          "kappa_A_B": 0.875,
+          "kappa_A_C": 0.881,
+          "kappa_B_C": 0.926,
+          "prevalence_A": 0.065,
+          "prevalence_B": 0.064,
+          "prevalence_C": 0.067,
+          "all_three_agree": 0.981
+        },
+        "celtic": {
+          "fleiss_kappa": 0.557,
+          "mean_pairwise_kappa": 0.551,
+          "kappa_A_B": 0.487,
+          "kappa_A_C": 0.471,
+          "kappa_B_C": 0.695,
+          "prevalence_A": 0.01,
+          "prevalence_B": 0.013,
+          "prevalence_C": 0.012,
+          "all_three_agree": 0.985
+        },
+        "indian_hindu": {
+          "fleiss_kappa": 0.754,
+          "mean_pairwise_kappa": 0.753,
+          "kappa_A_B": 0.741,
+          "kappa_A_C": 0.779,
+          "kappa_B_C": 0.738,
+          "prevalence_A": 0.02,
+          "prevalence_B": 0.015,
+          "prevalence_C": 0.023,
+          "all_three_agree": 0.986
+        },
+        "near_east_mesopotamian": {
+          "fleiss_kappa": 0.399,
+          "mean_pairwise_kappa": 0.413,
+          "kappa_A_B": 0.476,
+          "kappa_A_C": 0.322,
+          "kappa_B_C": 0.44,
+          "prevalence_A": 0.007,
+          "prevalence_B": 0.006,
+          "prevalence_C": 0.018,
+          "all_three_agree": 0.982
+        },
+        "mesoamerican_south_american": {
+          "fleiss_kappa": 0.719,
+          "mean_pairwise_kappa": 0.713,
+          "kappa_A_B": 0.694,
+          "kappa_A_C": 0.629,
+          "kappa_B_C": 0.816,
+          "prevalence_A": 0.011,
+          "prevalence_B": 0.015,
+          "prevalence_C": 0.017,
+          "all_three_agree": 0.988
+        },
+        "indigenous": {
+          "fleiss_kappa": 0.53,
+          "mean_pairwise_kappa": 0.53,
+          "kappa_A_B": 0.485,
+          "kappa_A_C": 0.442,
+          "kappa_B_C": 0.664,
+          "prevalence_A": 0.008,
+          "prevalence_B": 0.007,
+          "prevalence_C": 0.008,
+          "all_three_agree": 0.989
+        },
+        "slavic": {
+          "fleiss_kappa": 0.495,
+          "mean_pairwise_kappa": 0.535,
+          "kappa_A_B": 0.726,
+          "kappa_A_C": 0.425,
+          "kappa_B_C": 0.455,
+          "prevalence_A": 0.005,
+          "prevalence_B": 0.006,
+          "prevalence_C": 0.018,
+          "all_three_agree": 0.985
+        },
+        "medieval_europe": {
+          "fleiss_kappa": 0.681,
+          "mean_pairwise_kappa": 0.68,
+          "kappa_A_B": 0.669,
+          "kappa_A_C": 0.63,
+          "kappa_B_C": 0.741,
+          "prevalence_A": 0.194,
+          "prevalence_B": 0.227,
+          "prevalence_C": 0.192,
+          "all_three_agree": 0.844
+        },
+        "renaissance_early_modern_europe": {
+          "fleiss_kappa": 0.512,
+          "mean_pairwise_kappa": 0.499,
+          "kappa_A_B": 0.441,
+          "kappa_A_C": 0.392,
+          "kappa_B_C": 0.663,
+          "prevalence_A": 0.046,
+          "prevalence_B": 0.114,
+          "prevalence_C": 0.144,
+          "all_three_agree": 0.867
+        },
+        "islamic_world": {
+          "fleiss_kappa": 0.684,
+          "mean_pairwise_kappa": 0.679,
+          "kappa_A_B": 0.626,
+          "kappa_A_C": 0.65,
+          "kappa_B_C": 0.761,
+          "prevalence_A": 0.027,
+          "prevalence_B": 0.038,
+          "prevalence_C": 0.043,
+          "all_three_agree": 0.967
+        },
+        "african": {
+          "fleiss_kappa": 0.743,
+          "mean_pairwise_kappa": 0.745,
+          "kappa_A_B": 0.766,
+          "kappa_A_C": 0.697,
+          "kappa_B_C": 0.771,
+          "prevalence_A": 0.012,
+          "prevalence_B": 0.012,
+          "prevalence_C": 0.018,
+          "all_three_agree": 0.989
+        },
+        "american_us": {
+          "fleiss_kappa": 0.784,
+          "mean_pairwise_kappa": 0.784,
+          "kappa_A_B": 0.777,
+          "kappa_A_C": 0.772,
+          "kappa_B_C": 0.804,
+          "prevalence_A": 0.075,
+          "prevalence_B": 0.075,
+          "prevalence_C": 0.067,
+          "all_three_agree": 0.957
+        },
+        "modern_19th_century": {
+          "fleiss_kappa": 0.265,
+          "mean_pairwise_kappa": 0.258,
+          "kappa_A_B": 0.229,
+          "kappa_A_C": 0.175,
+          "kappa_B_C": 0.37,
+          "prevalence_A": 0.017,
+          "prevalence_B": 0.027,
+          "prevalence_C": 0.057,
+          "all_three_agree": 0.928
+        },
+        "world_war_1": {
+          "fleiss_kappa": 0.828,
+          "mean_pairwise_kappa": 0.831,
+          "kappa_A_B": 0.787,
+          "kappa_A_C": 0.795,
+          "kappa_B_C": 0.911,
+          "prevalence_A": 0.033,
+          "prevalence_B": 0.025,
+          "prevalence_C": 0.025,
+          "all_three_agree": 0.986
+        },
+        "world_war_2": {
+          "fleiss_kappa": 0.739,
+          "mean_pairwise_kappa": 0.74,
+          "kappa_A_B": 0.721,
+          "kappa_A_C": 0.695,
+          "kappa_B_C": 0.803,
+          "prevalence_A": 0.057,
+          "prevalence_B": 0.051,
+          "prevalence_C": 0.062,
+          "all_three_agree": 0.958
+        },
+        "cold_war_contemporary": {
+          "fleiss_kappa": 0.377,
+          "mean_pairwise_kappa": 0.422,
+          "kappa_A_B": 0.598,
+          "kappa_A_C": 0.334,
+          "kappa_B_C": 0.334,
+          "prevalence_A": 0.004,
+          "prevalence_B": 0.004,
+          "prevalence_C": 0.017,
+          "all_three_agree": 0.984
+        },
+        "other": {
+          "fleiss_kappa": 0.102,
+          "mean_pairwise_kappa": 0.196,
+          "kappa_A_B": 0.161,
+          "kappa_A_C": 0.104,
+          "kappa_B_C": 0.323,
+          "prevalence_A": 0.293,
+          "prevalence_B": 0.058,
+          "prevalence_C": 0.03,
+          "all_three_agree": 0.702
+        },
+        "unspecified": {
+          "fleiss_kappa": 0.53,
+          "mean_pairwise_kappa": 0.535,
+          "kappa_A_B": 0.467,
+          "kappa_A_C": 0.533,
+          "kappa_B_C": 0.604,
+          "prevalence_A": 0.226,
+          "prevalence_B": 0.369,
+          "prevalence_C": 0.23,
+          "all_three_agree": 0.719
+        }
+      }
+    },
+    "features": {
+      "mean_pairwise_jaccard": 0.62,
+      "labels": {
+        "narrative_story": {
+          "fleiss_kappa": 0.515,
+          "mean_pairwise_kappa": 0.52,
+          "kappa_A_B": 0.527,
+          "kappa_A_C": 0.462,
+          "kappa_B_C": 0.57,
+          "prevalence_A": 0.234,
+          "prevalence_B": 0.207,
+          "prevalence_C": 0.126,
+          "all_three_agree": 0.777
+        },
+        "characters": {
+          "fleiss_kappa": 0.577,
+          "mean_pairwise_kappa": 0.575,
+          "kappa_A_B": 0.553,
+          "kappa_A_C": 0.52,
+          "kappa_B_C": 0.653,
+          "prevalence_A": 0.092,
+          "prevalence_B": 0.108,
+          "prevalence_C": 0.144,
+          "all_three_agree": 0.871
+        },
+        "world_exploration": {
+          "fleiss_kappa": 0.511,
+          "mean_pairwise_kappa": 0.53,
+          "kappa_A_B": 0.486,
+          "kappa_A_C": 0.633,
+          "kappa_B_C": 0.471,
+          "prevalence_A": 0.112,
+          "prevalence_B": 0.222,
+          "prevalence_C": 0.094,
+          "all_three_agree": 0.821
+        },
+        "codex_encyclopedia": {
+          "fleiss_kappa": 0.801,
+          "mean_pairwise_kappa": 0.798,
+          "kappa_A_B": 0.764,
+          "kappa_A_C": 0.765,
+          "kappa_B_C": 0.865,
+          "prevalence_A": 0.052,
+          "prevalence_B": 0.075,
+          "prevalence_C": 0.069,
+          "all_three_agree": 0.964
+        },
+        "gameplay_systems": {
+          "fleiss_kappa": 0.485,
+          "mean_pairwise_kappa": 0.484,
+          "kappa_A_B": 0.407,
+          "kappa_A_C": 0.429,
+          "kappa_B_C": 0.615,
+          "prevalence_A": 0.13,
+          "prevalence_B": 0.284,
+          "prevalence_C": 0.268,
+          "all_three_agree": 0.728
+        },
+        "audiovisual_art_music": {
+          "fleiss_kappa": 0.532,
+          "mean_pairwise_kappa": 0.529,
+          "kappa_A_B": 0.479,
+          "kappa_A_C": 0.523,
+          "kappa_B_C": 0.585,
+          "prevalence_A": 0.025,
+          "prevalence_B": 0.055,
+          "prevalence_C": 0.045,
+          "all_three_agree": 0.944
+        },
+        "paratexts_community": {
+          "fleiss_kappa": 0.308,
+          "mean_pairwise_kappa": 0.323,
+          "kappa_A_B": 0.206,
+          "kappa_A_C": 0.276,
+          "kappa_B_C": 0.488,
+          "prevalence_A": 0.05,
+          "prevalence_B": 0.018,
+          "prevalence_C": 0.038,
+          "all_three_agree": 0.929
+        },
+        "unspecified": {
+          "fleiss_kappa": 0.498,
+          "mean_pairwise_kappa": 0.5,
+          "kappa_A_B": 0.47,
+          "kappa_A_C": 0.456,
+          "kappa_B_C": 0.573,
+          "prevalence_A": 0.493,
+          "prevalence_B": 0.477,
+          "prevalence_C": 0.412,
+          "all_three_agree": 0.626
+        }
+      }
+    },
+    "followup": {
+      "mean_pairwise_jaccard": 0.719,
+      "labels": {
+        "online_search_wiki": {
+          "fleiss_kappa": 0.714,
+          "mean_pairwise_kappa": 0.717,
+          "kappa_A_B": 0.685,
+          "kappa_A_C": 0.744,
+          "kappa_B_C": 0.721,
+          "prevalence_A": 0.111,
+          "prevalence_B": 0.176,
+          "prevalence_C": 0.129,
+          "all_three_agree": 0.898
+        },
+        "books_primary_sources": {
+          "fleiss_kappa": 0.708,
+          "mean_pairwise_kappa": 0.71,
+          "kappa_A_B": 0.685,
+          "kappa_A_C": 0.734,
+          "kappa_B_C": 0.71,
+          "prevalence_A": 0.087,
+          "prevalence_B": 0.139,
+          "prevalence_C": 0.099,
+          "all_three_agree": 0.915
+        },
+        "videos_documentaries_podcasts": {
+          "fleiss_kappa": 0.658,
+          "mean_pairwise_kappa": 0.658,
+          "kappa_A_B": 0.696,
+          "kappa_A_C": 0.609,
+          "kappa_B_C": 0.669,
+          "prevalence_A": 0.043,
+          "prevalence_B": 0.064,
+          "prevalence_C": 0.065,
+          "all_three_agree": 0.945
+        },
+        "formal_course_or_degree": {
+          "fleiss_kappa": 0.396,
+          "mean_pairwise_kappa": 0.365,
+          "kappa_A_B": 0.276,
+          "kappa_A_C": 0.228,
+          "kappa_B_C": 0.59,
+          "prevalence_A": 0.008,
+          "prevalence_B": 0.023,
+          "prevalence_C": 0.042,
+          "all_three_agree": 0.957
+        },
+        "travel_museum_heritage": {
+          "fleiss_kappa": 0.727,
+          "mean_pairwise_kappa": 0.727,
+          "kappa_A_B": 0.747,
+          "kappa_A_C": 0.71,
+          "kappa_B_C": 0.723,
+          "prevalence_A": 0.019,
+          "prevalence_B": 0.024,
+          "prevalence_C": 0.021,
+          "all_three_agree": 0.983
+        },
+        "discussion_with_others": {
+          "fleiss_kappa": 0.465,
+          "mean_pairwise_kappa": 0.464,
+          "kappa_A_B": 0.442,
+          "kappa_A_C": 0.475,
+          "kappa_B_C": 0.474,
+          "prevalence_A": 0.034,
+          "prevalence_B": 0.018,
+          "prevalence_C": 0.043,
+          "all_three_agree": 0.95
+        },
+        "other_games_media": {
+          "fleiss_kappa": 0.389,
+          "mean_pairwise_kappa": 0.364,
+          "kappa_A_B": 0.254,
+          "kappa_A_C": 0.283,
+          "kappa_B_C": 0.555,
+          "prevalence_A": 0.011,
+          "prevalence_B": 0.036,
+          "prevalence_C": 0.031,
+          "all_three_agree": 0.954
+        },
+        "creative_or_hobby": {
+          "fleiss_kappa": 0.484,
+          "mean_pairwise_kappa": 0.486,
+          "kappa_A_B": 0.52,
+          "kappa_A_C": 0.375,
+          "kappa_B_C": 0.562,
+          "prevalence_A": 0.009,
+          "prevalence_B": 0.015,
+          "prevalence_C": 0.028,
+          "all_three_agree": 0.974
+        },
+        "none_reported": {
+          "fleiss_kappa": 0.576,
+          "mean_pairwise_kappa": 0.577,
+          "kappa_A_B": 0.53,
+          "kappa_A_C": 0.538,
+          "kappa_B_C": 0.662,
+          "prevalence_A": 0.59,
+          "prevalence_B": 0.618,
+          "prevalence_C": 0.637,
+          "all_three_agree": 0.699
+        }
+      }
+    },
+    "transfer": {
+      "mean_pairwise_jaccard": 0.725,
+      "labels": {
+        "school_class": {
+          "fleiss_kappa": 0.681,
+          "mean_pairwise_kappa": 0.678,
+          "kappa_A_B": 0.747,
+          "kappa_A_C": 0.641,
+          "kappa_B_C": 0.647,
+          "prevalence_A": 0.141,
+          "prevalence_B": 0.158,
+          "prevalence_C": 0.094,
+          "all_three_agree": 0.891
+        },
+        "higher_education": {
+          "fleiss_kappa": 0.71,
+          "mean_pairwise_kappa": 0.708,
+          "kappa_A_B": 0.687,
+          "kappa_A_C": 0.674,
+          "kappa_B_C": 0.762,
+          "prevalence_A": 0.037,
+          "prevalence_B": 0.049,
+          "prevalence_C": 0.05,
+          "all_three_agree": 0.962
+        },
+        "exam_or_quiz": {
+          "fleiss_kappa": 0.73,
+          "mean_pairwise_kappa": 0.727,
+          "kappa_A_B": 0.648,
+          "kappa_A_C": 0.739,
+          "kappa_B_C": 0.795,
+          "prevalence_A": 0.027,
+          "prevalence_B": 0.048,
+          "prevalence_C": 0.039,
+          "all_three_agree": 0.971
+        },
+        "reading_or_media": {
+          "fleiss_kappa": 0.398,
+          "mean_pairwise_kappa": 0.399,
+          "kappa_A_B": 0.357,
+          "kappa_A_C": 0.411,
+          "kappa_B_C": 0.43,
+          "prevalence_A": 0.03,
+          "prevalence_B": 0.05,
+          "prevalence_C": 0.031,
+          "all_three_agree": 0.936
+        },
+        "travel_or_museum": {
+          "fleiss_kappa": 0.73,
+          "mean_pairwise_kappa": 0.727,
+          "kappa_A_B": 0.764,
+          "kappa_A_C": 0.708,
+          "kappa_B_C": 0.709,
+          "prevalence_A": 0.03,
+          "prevalence_B": 0.029,
+          "prevalence_C": 0.018,
+          "all_three_agree": 0.98
+        },
+        "conversation_social": {
+          "fleiss_kappa": 0.574,
+          "mean_pairwise_kappa": 0.574,
+          "kappa_A_B": 0.521,
+          "kappa_A_C": 0.547,
+          "kappa_B_C": 0.654,
+          "prevalence_A": 0.03,
+          "prevalence_B": 0.037,
+          "prevalence_C": 0.027,
+          "all_three_agree": 0.962
+        },
+        "work_career": {
+          "fleiss_kappa": 0.516,
+          "mean_pairwise_kappa": 0.514,
+          "kappa_A_B": 0.486,
+          "kappa_A_C": 0.529,
+          "kappa_B_C": 0.527,
+          "prevalence_A": 0.01,
+          "prevalence_B": 0.011,
+          "prevalence_C": 0.015,
+          "all_three_agree": 0.983
+        },
+        "none_reported": {
+          "fleiss_kappa": 0.497,
+          "mean_pairwise_kappa": 0.504,
+          "kappa_A_B": 0.487,
+          "kappa_A_C": 0.498,
+          "kappa_B_C": 0.527,
+          "prevalence_A": 0.604,
+          "prevalence_B": 0.597,
+          "prevalence_C": 0.771,
+          "all_three_agree": 0.66
+        }
+      }
+    },
+    "themes": {
+      "mean_pairwise_jaccard": 0.705,
+      "labels": {
+        "T1_narrative_immersion": {
+          "fleiss_kappa": 0.441,
+          "mean_pairwise_kappa": 0.441,
+          "kappa_A_B": 0.401,
+          "kappa_A_C": 0.429,
+          "kappa_B_C": 0.494,
+          "prevalence_A": 0.087,
+          "prevalence_B": 0.142,
+          "prevalence_C": 0.095,
+          "all_three_agree": 0.839
+        },
+        "T2_emotional_attachment_humanization": {
+          "fleiss_kappa": 0.427,
+          "mean_pairwise_kappa": 0.426,
+          "kappa_A_B": 0.417,
+          "kappa_A_C": 0.37,
+          "kappa_B_C": 0.49,
+          "prevalence_A": 0.032,
+          "prevalence_B": 0.038,
+          "prevalence_C": 0.032,
+          "all_three_agree": 0.944
+        },
+        "T3_exploration_beyond_game": {
+          "fleiss_kappa": 0.613,
+          "mean_pairwise_kappa": 0.613,
+          "kappa_A_B": 0.565,
+          "kappa_A_C": 0.572,
+          "kappa_B_C": 0.701,
+          "prevalence_A": 0.237,
+          "prevalence_B": 0.332,
+          "prevalence_C": 0.29,
+          "all_three_agree": 0.763
+        },
+        "T4_cognitive_shift_cultural_reflection": {
+          "fleiss_kappa": 0.482,
+          "mean_pairwise_kappa": 0.49,
+          "kappa_A_B": 0.429,
+          "kappa_A_C": 0.455,
+          "kappa_B_C": 0.585,
+          "prevalence_A": 0.081,
+          "prevalence_B": 0.048,
+          "prevalence_C": 0.059,
+          "all_three_agree": 0.909
+        },
+        "T5_entertainment_vs_authenticity": {
+          "fleiss_kappa": 0.689,
+          "mean_pairwise_kappa": 0.689,
+          "kappa_A_B": 0.672,
+          "kappa_A_C": 0.658,
+          "kappa_B_C": 0.738,
+          "prevalence_A": 0.158,
+          "prevalence_B": 0.136,
+          "prevalence_C": 0.171,
+          "all_three_agree": 0.878
+        }
+      }
+    }
+  },
+  "single_label": {
+    "role": {
+      "fleiss_kappa": 0.361,
+      "mean_pairwise_kappa": 0.44,
+      "kappa_A_B": 0.338,
+      "kappa_A_C": 0.265,
+      "kappa_B_C": 0.716,
+      "all_three_agree": 0.866
+    },
+    "edu": {
+      "fleiss_kappa": 0.677,
+      "mean_pairwise_kappa": 0.678,
+      "kappa_A_B": 0.724,
+      "kappa_A_C": 0.642,
+      "kappa_B_C": 0.667,
+      "all_three_agree": 0.843
+    },
+    "stage": {
+      "fleiss_kappa": 0.535,
+      "mean_pairwise_kappa": 0.539,
+      "kappa_A_B": 0.555,
+      "kappa_A_C": 0.495,
+      "kappa_B_C": 0.567,
+      "all_three_agree": 0.707
+    },
+    "accuracy": {
+      "fleiss_kappa": 0.515,
+      "mean_pairwise_kappa": 0.516,
+      "kappa_A_B": 0.467,
+      "kappa_A_C": 0.497,
+      "kappa_B_C": 0.583,
+      "all_three_agree": 0.686
+    },
+    "valence": {
+      "fleiss_kappa": 0.516,
+      "mean_pairwise_kappa": 0.517,
+      "kappa_A_B": 0.461,
+      "kappa_A_C": 0.544,
+      "kappa_B_C": 0.545,
+      "all_three_agree": 0.874
+    },
+    "ironic": {
+      "fleiss_kappa": 0.426,
+      "mean_pairwise_kappa": 0.431,
+      "kappa_A_B": 0.445,
+      "kappa_A_C": 0.455,
+      "kappa_B_C": 0.393,
+      "all_three_agree": 0.909
+    },
+    "pii": {
+      "fleiss_kappa": 0.091,
+      "mean_pairwise_kappa": 0.093,
+      "kappa_A_B": 0.073,
+      "kappa_A_C": 0.094,
+      "kappa_B_C": 0.111,
+      "all_three_agree": 0.993
+    },
+    "minor": {
+      "fleiss_kappa": 0.238,
+      "mean_pairwise_kappa": 0.243,
+      "kappa_A_B": 0.234,
+      "kappa_A_C": 0.268,
+      "kappa_B_C": 0.227,
+      "all_three_agree": 0.978
+    }
+  },
+  "verification": {
+    "n_passed_coding": 7520,
+    "n_judged_by_all_three": 7520,
+    "evidence_type": {
+      "fleiss_kappa": 0.516,
+      "mean_pairwise_kappa": 0.517,
+      "pairwise": {
+        "A_B": {
+          "percent_agreement": 0.743,
+          "kappa": 0.509
+        },
+        "A_C": {
+          "percent_agreement": 0.721,
+          "kappa": 0.485
+        },
+        "B_C": {
+          "percent_agreement": 0.742,
+          "kappa": 0.556
+        }
+      },
+      "all_three_agree": 0.627
+    },
+    "supported_vs_not": {
+      "fleiss_kappa": 0.4,
+      "mean_pairwise_kappa": 0.404,
+      "pairwise": {
+        "A_B": {
+          "percent_agreement": 0.892,
+          "kappa": 0.4
+        },
+        "A_C": {
+          "percent_agreement": 0.854,
+          "kappa": 0.374
+        },
+        "B_C": {
+          "percent_agreement": 0.888,
+          "kappa": 0.438
+        }
+      },
+      "all_three_agree": 0.817
+    },
+    "not_supported_by_verifier": {
+      "V1": 925,
+      "V2": 574,
+      "V3": 1092
+    },
+    "n_verifier_2_standin": 0,
+    "n_removed_not_supported": 695,
+    "removed_share": 0.092
+  },
+  "legacy_adjudicator": {
+    "n_disputed_by_A_and_B": 2179,
+    "n_compared": 2179,
+    "coder_C_included": 506,
+    "adjudicator_included": 530,
+    "percent_agreement": 0.856,
+    "kappa": 0.602,
+    "passed_coding_two_coder_rule": 7544,
+    "passed_coding_three_coder_rule": 7520,
+    "passed_under_both_rules": 7375
+  },
+  "jev": {
+    "model": "jev-1.14.0",
+    "n_items": 13196,
+    "auc_vs_three_coder_majority": 0.945,
+    "at_threshold_0.5": {
+      "percent_agreement_with_majority": 0.867,
+      "kappa_with_majority": 0.733,
+      "kappa_with_coder_A": 0.615,
+      "kappa_with_coder_B": 0.659,
+      "kappa_with_coder_C": 0.783,
+      "jev_include_rate": 0.511
+    },
+    "mean_p_include_by_votes": {
+      "3": 0.876,
+      "2": 0.462,
+      "1": 0.264,
+      "0": 0.12
+    },
+    "evidence_type_vs_final_label": {
+      "n": 6782,
+      "percent_agreement": 0.86,
+      "kappa": 0.707,
+      "jev_says_not_supported": 167
+    },
+    "combined_dissent_rule": {
+      "p_include_below": 0.2,
+      "n_removed": 43
+    },
+    "not_supported_vs_verifier_majority": {
+      "n": 7520,
+      "percent_agreement": 0.928,
+      "kappa": 0.531
+    }
+  },
+  "screening_audit": {
+    "n_screened_out": 13314,
+    "n_audited": 300,
+    "n_audited_found_includable": 16,
+    "false_negative_rate": 0.0533,
+    "ci95": [
+      0.0279,
+      0.0788
+    ],
+    "estimated_missed_items": 710
+  }
+}

@@ -1,0 +1,336 @@
+{
+ "n_released": 6638,
+ "figures": [
+  {
+   "file": "fig1_selection_flow",
+   "title": "From retrieved posts to the released corpus",
+   "caption": "FIGURE 1. Selection of items for the corpus. Solid boxes are the sets of items that remain after each step, and dashed boxes are the items removed at that step. Screening was done by one model; inclusion needed at least two of three independent model coders; verification removed items that at least two of three model verifiers judged not supported by the text. Counts are items (posts, comments, captions or tweets). A random audit of 300 screened-out items is reported in the methods document. No step involved human coding.",
+   "table_head": [
+    "Step",
+    "Items remaining",
+    "Removed at this step"
+   ],
+   "table_rows": [
+    [
+     "Retrieved items",
+     "184,774",
+     ""
+    ],
+    [
+     "Candidates",
+     "26,210",
+     "158,564"
+    ],
+    [
+     "Passed screening",
+     "13,196",
+     "13,014"
+    ],
+    [
+     "Included by coders",
+     "7,520",
+     "5,676"
+    ],
+    [
+     "Evidence verified",
+     "6,825",
+     "695"
+    ],
+    [
+     "Released corpus",
+     "6,638",
+     "187"
+    ]
+   ]
+  },
+  {
+   "file": "fig2_learning_dimensions",
+   "title": "What players say they got from the game",
+   "caption": "FIGURE 2. Kinds of learning reported in the 6,638 released items. An item counts toward a dimension when at least two of the coders who included it assigned that label; an item can carry several labels, so shares sum to more than 100%. Shares describe this corpus, which was assembled by keyword search, and are not estimates of how common each kind of learning is among players. Exact counts are in the table.",
+   "table_head": [
+    "Learning dimension",
+    "Items",
+    "Share"
+   ],
+   "table_rows": [
+    [
+     "Knowledge gained",
+     "3,896",
+     "58.7%"
+    ],
+    [
+     "Interest or curiosity sparked",
+     "2,914",
+     "43.9%"
+    ],
+    [
+     "Looked things up afterwards",
+     "1,329",
+     "20.0%"
+    ],
+    [
+     "Judged the game's accuracy",
+     "1,326",
+     "20.0%"
+    ],
+    [
+     "Link to school or university",
+     "987",
+     "14.9%"
+    ],
+    [
+     "Identity or life path",
+     "786",
+     "11.8%"
+    ],
+    [
+     "Prepared for later learning",
+     "594",
+     "8.9%"
+    ],
+    [
+     "Changed perspective",
+     "424",
+     "6.4%"
+    ],
+    [
+     "Emotional connection",
+     "196",
+     "3.0%"
+    ],
+    [
+     "Misconception picked up",
+     "107",
+     "1.6%"
+    ],
+    [
+     "Scepticism or no learning",
+     "99",
+     "1.5%"
+    ]
+   ]
+  },
+  {
+   "file": "fig3_games_credited",
+   "title": "The games players credit most often",
+   "caption": "FIGURE 3. The twelve game titles or series credited in the most items. A game is counted when at least two including coders recorded it; one item can credit several games, and an item naming a single Assassin's Creed title is counted under that title and under the series. The ranking reflects the search terms and communities sampled as well as the games themselves.",
+   "table_head": [
+    "Game or series",
+    "Items"
+   ],
+   "table_rows": [
+    [
+     "Assassin's Creed (series)",
+     "1,436"
+    ],
+    [
+     "Europa Universalis",
+     "783"
+    ],
+    [
+     "Age of Empires",
+     "551"
+    ],
+    [
+     "Crusader Kings",
+     "538"
+    ],
+    [
+     "Sid Meier's Civilization",
+     "462"
+    ],
+    [
+     "Total War (series)",
+     "421"
+    ],
+    [
+     "God of War",
+     "323"
+    ],
+    [
+     "Assassin's Creed Odyssey",
+     "315"
+    ],
+    [
+     "Paradox grand strategy (unspecified)",
+     "311"
+    ],
+    [
+     "Hearts of Iron",
+     "297"
+    ],
+    [
+     "Assassin's Creed Origins",
+     "250"
+    ],
+    [
+     "Dynasty Warriors / Three Kingdoms",
+     "197"
+    ]
+   ]
+  },
+  {
+   "file": "fig4_evidence_by_platform",
+   "title": "How the text supports the claim of learning, by platform",
+   "caption": "FIGURE 4. Evidence type of released items on each platform. Each item has one evidence type, the label given by at least two of three model verifiers: the text credits the game directly; the text makes a grounded judgement of the game's accuracy; the text shows prior interest or knowledge that the game built on; or the claim is clear only when read with its thread. Bars show shares within a platform, and n is the number of released items from that platform. Platforms were sampled differently, so the bars are not a like-for-like comparison of the platforms' users.",
+   "table_head": [
+    "Platform",
+    "n",
+    "Game credited directly",
+    "Accuracy judged",
+    "Prior interest or knowledge",
+    "Clear only in thread context"
+   ],
+   "table_rows": [
+    [
+     "Reddit",
+     "4,376",
+     "72.3%",
+     "10.3%",
+     "7.5%",
+     "9.9%"
+    ],
+    [
+     "YouTube",
+     "1,125",
+     "56.4%",
+     "24.7%",
+     "16.1%",
+     "2.8%"
+    ],
+    [
+     "X",
+     "1,009",
+     "89.7%",
+     "1.5%",
+     "7.1%",
+     "1.7%"
+    ],
+    [
+     "TikTok",
+     "128",
+     "73.4%",
+     "11.7%",
+     "7.0%",
+     "7.8%"
+    ]
+   ]
+  },
+  {
+   "file": "fig5_decision_model_vs_coders",
+   "title": "An independent decision model tracks the coders' votes",
+   "caption": "FIGURE 5. Agreement between the three model coders and a fourth, independent decision model. Bars show the decision model's mean probability that an item meets the inclusion criterion (0 to 1), for the 13,196 coded items grouped by how many of the three coders included them. The vertical line marks the inclusion rule (at least two coders). The decision model saw the same de-identified text and none of the coders' decisions. Standard errors of the means are below 0.01 and are not drawn.",
+   "table_head": [
+    "Coders who included the item",
+    "Items",
+    "Mean probability",
+    "Standard error"
+   ],
+   "table_rows": [
+    [
+     "None",
+     "3,876",
+     "0.12",
+     "0.002"
+    ],
+    [
+     "One",
+     "1,800",
+     "0.26",
+     "0.006"
+    ],
+    [
+     "Two",
+     "1,748",
+     "0.46",
+     "0.007"
+    ],
+    [
+     "Three",
+     "5,772",
+     "0.88",
+     "0.002"
+    ]
+   ]
+  },
+  {
+   "file": "fig6_posting_year",
+   "title": "When the items were posted",
+   "caption": "FIGURE 6. Year in which released items were posted, 2010 to 2026. Counts are items per calendar year; one item from 2009 is omitted. Items were collected in late 2026 through search services that favour recent and popular posts, so the rise over time reflects what search returns as much as how much players wrote.",
+   "table_head": [
+    "Year",
+    "Items"
+   ],
+   "table_rows": [
+    [
+     "2010",
+     "23"
+    ],
+    [
+     "2011",
+     "68"
+    ],
+    [
+     "2012",
+     "56"
+    ],
+    [
+     "2013",
+     "81"
+    ],
+    [
+     "2014",
+     "96"
+    ],
+    [
+     "2015",
+     "146"
+    ],
+    [
+     "2016",
+     "240"
+    ],
+    [
+     "2017",
+     "228"
+    ],
+    [
+     "2018",
+     "360"
+    ],
+    [
+     "2019",
+     "545"
+    ],
+    [
+     "2020",
+     "488"
+    ],
+    [
+     "2021",
+     "503"
+    ],
+    [
+     "2022",
+     "648"
+    ],
+    [
+     "2023",
+     "563"
+    ],
+    [
+     "2024",
+     "919"
+    ],
+    [
+     "2025",
+     "780"
+    ],
+    [
+     "2026",
+     "842"
+    ]
+   ]
+  }
+ ]
+}

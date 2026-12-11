@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this corpus, please cite it as below."
+type: dataset
+title: "Learning from Play (LfP) Corpus: Player self-reports of learning about history, mythology and culture from video games"
+version: "1.0"
+date-released: "2026-12-10"
+authors:
+  - name: "Learning from Play Corpus maintainers"
+repository-code: "https://github.com/devanwaltonai-blip/learning-from-play-corpus"
+url: "https://devanwaltonai-blip.github.io/learning-from-play-corpus/"
+license: CC-BY-4.0
+keywords: [game-based learning, history education, mythology, informal learning, social media corpus]
