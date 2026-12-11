@@ -31,6 +31,8 @@
 - Six more figures on what the accounts show (curiosity and follow-up, what players did next,
   where learning was used later, life stage at play, features credited by type of game, stance
   on accuracy); figures renumbered 1 to 12. Page redesigned.
+- Archived at Zenodo from the v1.0 GitHub release: https://doi.org/10.5281/zenodo.25077402
+  (all versions: https://doi.org/10.5281/zenodo.25077401).
 - Licences: CC BY 4.0 for codes, paraphrases and documentation; MIT for scripts. The text of each
   post remains its author's.
 

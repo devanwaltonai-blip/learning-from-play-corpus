@@ -2,6 +2,8 @@
 
 **Player self-reports of learning about history, mythology and culture from video games.** Version 1.0. 6,638 coded items from Reddit, YouTube, TikTok and X.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25077401.svg)](https://doi.org/10.5281/zenodo.25077401)
+
 > Project page with figures and downloads: https://devanwaltonai-blip.github.io/learning-from-play-corpus/
 >
 > Status: version 1.0, openly released. Codes are model-assigned (three independent coders, majority rule) and have not been validated by human coders. Read the terms of use and the removal procedure in `docs/ETHICS_AND_GOVERNANCE.md` before using the full-text tier.
@@ -176,6 +178,6 @@ Every stage is cached and resumable. Search results change over time, so a fresh
 
 ## Citation
 
-Walton, D. (2026). *Learning from Play (LfP) Corpus: Player self-reports of learning about history, mythology and culture from video games* (Version 1.0) [Data set]. https://github.com/devanwaltonai-blip/learning-from-play-corpus
+Walton, D. (2026). *Learning from Play (LfP) Corpus: Player self-reports of learning about history, mythology and culture from video games* (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25077402
 
-Machine-readable citation: `CITATION.cff`.
+That DOI is for version 1.0. The DOI https://doi.org/10.5281/zenodo.25077401 always resolves to the latest version. Machine-readable citation: `CITATION.cff`.

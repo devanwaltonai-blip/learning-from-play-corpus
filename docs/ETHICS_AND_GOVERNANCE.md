@@ -22,7 +22,7 @@ The text of each post remains the work of its author. The codes, paraphrases and
 
 ## Removal requests
 
-If you wrote a post in this corpus, or represent a platform, and want an item removed: open an issue in the repository that hosts this corpus, giving the `item_id` or enough of the text to find the item. You do not need to give a reason. The item is removed from every tier in the next release, and its row in the selection log is marked as removed on request.
+If you wrote a post in this corpus, or represent a platform, and want an item removed: open an issue in the repository that hosts this corpus, giving the `item_id` or enough of the text to find the item. You do not need to give a reason. The item is removed from every tier in the next release, and its row in the selection log is marked as removed on request. Each release is also archived at Zenodo (version 1.0: https://doi.org/10.5281/zenodo.25077402). An archived version cannot be edited, so a removed item leaves the repository and every later version at once, and its removal from an archived copy is requested from Zenodo by the maintainer.
 
 ## What was collected
 

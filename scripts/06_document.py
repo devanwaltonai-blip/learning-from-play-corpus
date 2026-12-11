@@ -341,7 +341,7 @@ The text of each post remains the work of its author. The codes, paraphrases and
 
 ## Removal requests
 
-If you wrote a post in this corpus, or represent a platform, and want an item removed: open an issue in the repository that hosts this corpus, giving the `item_id` or enough of the text to find the item. You do not need to give a reason. The item is removed from every tier in the next release, and its row in the selection log is marked as removed on request.
+If you wrote a post in this corpus, or represent a platform, and want an item removed: open an issue in the repository that hosts this corpus, giving the `item_id` or enough of the text to find the item. You do not need to give a reason. The item is removed from every tier in the next release, and its row in the selection log is marked as removed on request. Each release is also archived at Zenodo (version 1.0: https://doi.org/10.5281/zenodo.25077402). An archived version cannot be edited, so a removed item leaves the repository and every later version at once, and its removal from an archived copy is requested from Zenodo by the maintainer.
 
 ## What was collected
 
@@ -475,6 +475,8 @@ readme = f"""# {TITLE}
 
 **{SUB}.** Version {V}. {N:,} coded items from Reddit, YouTube, TikTok and X.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25077401.svg)](https://doi.org/10.5281/zenodo.25077401)
+
 > Project page with figures and downloads: https://devanwaltonai-blip.github.io/learning-from-play-corpus/
 >
 > Status: version {V}, openly released. Codes are model-assigned (three independent coders, majority rule) and have not been validated by human coders. Read the terms of use and the removal procedure in `docs/ETHICS_AND_GOVERNANCE.md` before using the full-text tier.
@@ -567,9 +569,9 @@ Every stage is cached and resumable. Search results change over time, so a fresh
 
 ## Citation
 
-Walton, D. ({S['generated_at'][:4]}). *{TITLE}: {SUB}* (Version {V}) [Data set]. https://github.com/devanwaltonai-blip/learning-from-play-corpus
+Walton, D. ({S['generated_at'][:4]}). *{TITLE}: {SUB}* (Version {V}) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25077402
 
-Machine-readable citation: `CITATION.cff`.
+That DOI is for version {V}. The DOI https://doi.org/10.5281/zenodo.25077401 always resolves to the latest version. Machine-readable citation: `CITATION.cff`.
 """
 (ROOT / "README.md").write_text(readme, encoding="utf-8")
 (RELEASE / "README.md").write_text(

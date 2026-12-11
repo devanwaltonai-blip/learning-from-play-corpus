@@ -13,7 +13,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 OWNER, REPO = "devanwaltonai-blip", "learning-from-play-corpus"
 AUTHOR, AUTHOR_CITE = "Devan Walton", "Walton, D."
-DOI = ""  # set once the Zenodo record exists, e.g. "10.5281/zenodo.1234567"
+DOI = "10.5281/zenodo.25077402"  # set once the Zenodo record exists, e.g. "10.5281/zenodo.1234567"
 GH = f"https://github.com/{OWNER}/{REPO}"
 SITE = f"https://{OWNER}.github.io/{REPO}/"
 S = json.loads((ROOT / "logs" / "dataset_summary.json").read_text(encoding="utf-8"))
