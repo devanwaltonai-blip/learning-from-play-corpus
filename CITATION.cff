@@ -5,7 +5,8 @@ title: "Learning from Play (LfP) Corpus: Player self-reports of learning about h
 version: "1.0"
 date-released: "2026-12-10"
 authors:
-  - name: "Learning from Play Corpus maintainers"
+  - family-names: "Walton"
+    given-names: "Devan"
 repository-code: "https://github.com/devanwaltonai-blip/learning-from-play-corpus"
 url: "https://devanwaltonai-blip.github.io/learning-from-play-corpus/"
 license: CC-BY-4.0

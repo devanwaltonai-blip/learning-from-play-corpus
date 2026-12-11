@@ -176,4 +176,6 @@ Every stage is cached and resumable. Search results change over time, so a fresh
 
 ## Citation
 
-Learning from Play Corpus maintainers (2026). *Learning from Play (LfP) Corpus: Player self-reports of learning about history, mythology and culture from video games* (Version 1.0) [Data set]. See `CITATION.cff`.
+Walton, D. (2026). *Learning from Play (LfP) Corpus: Player self-reports of learning about history, mythology and culture from video games* (Version 1.0) [Data set]. https://github.com/devanwaltonai-blip/learning-from-play-corpus
+
+Machine-readable citation: `CITATION.cff`.

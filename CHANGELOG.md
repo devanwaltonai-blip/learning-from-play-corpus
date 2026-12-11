@@ -27,6 +27,10 @@
 - Added six monochrome figures (`figures/`, `scripts/07_figures.py`) and a project page
   (`index.html`, `scripts/08_site.py`). Page imagery is public-domain artwork from Wikimedia
   Commons; no game artwork is reproduced.
+- Author named: Devan Walton (citation, `CITATION.cff`, datasheet, page).
+- Six more figures on what the accounts show (curiosity and follow-up, what players did next,
+  where learning was used later, life stage at play, features credited by type of game, stance
+  on accuracy); figures renumbered 1 to 12. Page redesigned.
 - Licences: CC BY 4.0 for codes, paraphrases and documentation; MIT for scripts. The text of each
   post remains its author's.
 

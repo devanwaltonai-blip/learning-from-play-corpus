@@ -8,7 +8,7 @@
 
 **Gap addressed.** Survey and interview studies in this area use small samples and researcher-prompted recall. This corpus offers unprompted, naturally occurring accounts at larger scale, across many games and four platforms.
 
-**Creators and funding.** Built and maintained by the owner of the repository that hosts the corpus, working with an AI coding assistant. No external funding is recorded.
+**Creators and funding.** Created and maintained by Devan Walton, working with an AI coding assistant. No external funding is recorded.
 
 ## Composition
 

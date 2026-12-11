@@ -399,7 +399,7 @@ ds = f"""# Datasheet - {TITLE} v{V}
 
 **Gap addressed.** Survey and interview studies in this area use small samples and researcher-prompted recall. This corpus offers unprompted, naturally occurring accounts at larger scale, across many games and four platforms.
 
-**Creators and funding.** Built and maintained by the owner of the repository that hosts the corpus, working with an AI coding assistant. No external funding is recorded.
+**Creators and funding.** Created and maintained by Devan Walton, working with an AI coding assistant. No external funding is recorded.
 
 ## Composition
 
@@ -567,7 +567,9 @@ Every stage is cached and resumable. Search results change over time, so a fresh
 
 ## Citation
 
-Learning from Play Corpus maintainers ({S['generated_at'][:4]}). *{TITLE}: {SUB}* (Version {V}) [Data set]. See `CITATION.cff`.
+Walton, D. ({S['generated_at'][:4]}). *{TITLE}: {SUB}* (Version {V}) [Data set]. https://github.com/devanwaltonai-blip/learning-from-play-corpus
+
+Machine-readable citation: `CITATION.cff`.
 """
 (ROOT / "README.md").write_text(readme, encoding="utf-8")
 (RELEASE / "README.md").write_text(

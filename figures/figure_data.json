@@ -2,51 +2,12 @@
  "n_released": 6638,
  "figures": [
   {
-   "file": "fig1_selection_flow",
-   "title": "From retrieved posts to the released corpus",
-   "caption": "FIGURE 1. Selection of items for the corpus. Solid boxes are the sets of items that remain after each step, and dashed boxes are the items removed at that step. Screening was done by one model; inclusion needed at least two of three independent model coders; verification removed items that at least two of three model verifiers judged not supported by the text. Counts are items (posts, comments, captions or tweets). A random audit of 300 screened-out items is reported in the methods document. No step involved human coding.",
-   "table_head": [
-    "Step",
-    "Items remaining",
-    "Removed at this step"
-   ],
-   "table_rows": [
-    [
-     "Retrieved items",
-     "184,774",
-     ""
-    ],
-    [
-     "Candidates",
-     "26,210",
-     "158,564"
-    ],
-    [
-     "Passed screening",
-     "13,196",
-     "13,014"
-    ],
-    [
-     "Included by coders",
-     "7,520",
-     "5,676"
-    ],
-    [
-     "Evidence verified",
-     "6,825",
-     "695"
-    ],
-    [
-     "Released corpus",
-     "6,638",
-     "187"
-    ]
-   ]
-  },
-  {
-   "file": "fig2_learning_dimensions",
+   "num": 1,
+   "file": "fig01_learning_dimensions",
+   "group": "findings",
    "title": "What players say they got from the game",
-   "caption": "FIGURE 2. Kinds of learning reported in the 6,638 released items. An item counts toward a dimension when at least two of the coders who included it assigned that label; an item can carry several labels, so shares sum to more than 100%. Shares describe this corpus, which was assembled by keyword search, and are not estimates of how common each kind of learning is among players. Exact counts are in the table.",
+   "takeaway": "Most accounts report facts learned (59%), and nearly half report curiosity sparked (44%). One in five describes looking things up afterwards.",
+   "caption": "FIGURE 1. Kinds of learning reported in the 6,638 released items. An item counts toward a dimension when at least two of the coders who included it assigned that label; an item can carry several labels, so shares sum to more than 100%. Shares describe this corpus, which was assembled by keyword search, and are not estimates of how common each kind of learning is among players. Exact counts are in the table.",
    "table_head": [
     "Learning dimension",
     "Items",
@@ -111,9 +72,234 @@
    ]
   },
   {
-   "file": "fig3_games_credited",
+   "num": 2,
+   "file": "fig02_curiosity_routes",
+   "group": "findings",
+   "title": "Curiosity leads outward; facts lead back to class",
+   "takeaway": "When a game sparks curiosity, 48% of players describe doing something to learn more, against 13% otherwise. Accounts without curiosity are the ones more likely to mention school.",
+   "caption": "FIGURE 2. Three outcomes in accounts where the game sparked interest or curiosity (n = 2,914) and in accounts where it did not (n = 3,724). Bars show the share of items in each set that report a follow-up action of any kind, an effect on identity or life path, or later use of what was learned in a named setting such as a class, an exam or a trip. The codes come from the same reading of each item and are not independent of each other, so the figure describes how accounts are told and does not show cause. Error bars are one standard error of each share.",
+   "table_head": [
+    "Outcome",
+    "Curiosity sparked",
+    "No curiosity reported"
+   ],
+   "table_rows": [
+    [
+     "Did something to learn more",
+     "47.8%",
+     "12.9%"
+    ],
+    [
+     "Says it shaped identity or life path",
+     "23.2%",
+     "3.0%"
+    ],
+    [
+     "Used it later, at school or elsewhere",
+     "16.8%",
+     "25.4%"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "file": "fig03_followup_actions",
+   "group": "findings",
+   "title": "Where curiosity goes next",
+   "takeaway": "Players who follow up mostly turn to the web and to books: 797 items mention searching online or a wiki and 633 mention books or original sources.",
+   "caption": "FIGURE 3. What players say they did after the game to learn more, in the 1,875 items that mention one. A label counts when at least two including coders assigned it, and an item can carry several. Figures 3 and 4 share one scale so that they can be compared. Items that mention none are not shown; absence means the author did not say, not that nothing happened.",
+   "table_head": [
+    "",
+    "Items"
+   ],
+   "table_rows": [
+    [
+     "Searched online or read a wiki",
+     "797"
+    ],
+    [
+     "Read books or original sources",
+     "633"
+    ],
+    [
+     "Watched or listened to documentaries",
+     "315"
+    ],
+    [
+     "Talked it over with others",
+     "142"
+    ],
+    [
+     "Travelled or visited a museum",
+     "132"
+    ],
+    [
+     "Took a course or a degree",
+     "123"
+    ],
+    [
+     "Sought out other games or media",
+     "116"
+    ],
+    [
+     "Made something or took up a hobby",
+     "81"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "file": "fig04_where_it_was_used",
+   "group": "findings",
+   "title": "Where the learning turned up later",
+   "takeaway": "School is where game knowledge most often resurfaces: 677 items name a class, and 192 more name an exam or quiz.",
+   "caption": "FIGURE 4. Settings in which players say they later used what the game taught them, in the 1,436 items that mention one. A label counts when at least two including coders assigned it, and an item can carry several. Figures 3 and 4 share one scale so that they can be compared. Items that mention none are not shown; absence means the author did not say, not that nothing happened.",
+   "table_head": [
+    "",
+    "Items"
+   ],
+   "table_rows": [
+    [
+     "In a school class",
+     "677"
+    ],
+    [
+     "In university study",
+     "256"
+    ],
+    [
+     "In an exam or quiz",
+     "192"
+    ],
+    [
+     "When reading or watching",
+     "153"
+    ],
+    [
+     "In conversation",
+     "147"
+    ],
+    [
+     "On a trip or museum visit",
+     "144"
+    ],
+    [
+     "At work",
+     "62"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "file": "fig05_life_stage",
+   "group": "findings",
+   "title": "What a game does depends on when you meet it",
+   "takeaway": "Games met in childhood are the ones credited with shaping who someone became (36.7%). Games played in adolescence are tied to school (59.2%), and adults are the most likely to go and find out more (39.4%).",
+   "caption": "FIGURE 5. Three outcomes by the stage of life at which the author says they played, for the 1,456 items that state it. Points show the share of items at each stage that report an effect on identity or life path, a link to school or university, or a follow-up action of any kind. Most items do not say when the game was played and are left out, and the stage is often known only because the author mentions school or childhood, which raises the school link in adolescence and the identity link in childhood. Error bars are one standard error of each share.",
+   "table_head": [
+    "Outcome",
+    "Childhood",
+    "Adolescence",
+    "Adulthood"
+   ],
+   "table_rows": [
+    [
+     "Shaped identity or life path",
+     "36.7%",
+     "19.7%",
+     "9.6%"
+    ],
+    [
+     "Linked to school or university",
+     "20.3%",
+     "59.2%",
+     "21.4%"
+    ],
+    [
+     "Followed up on their own",
+     "26.2%",
+     "26.8%",
+     "39.4%"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "file": "fig06_features_by_game_type",
+   "group": "findings",
+   "title": "Open worlds teach through places, strategy games through rules",
+   "takeaway": "Assassin's Creed players point to the places they walked through (29%) and the story (21%). Strategy players point to the rules and systems (42%), which Assassin's Creed players almost never mention.",
+   "caption": "FIGURE 6. The feature of the game that players credit for what they learned, in items crediting an Assassin's Creed title and in items crediting a strategy game (Europa Universalis, Crusader Kings, Hearts of Iron, Victoria, Civilization, Total War or Age of Empires). Items crediting both are left out. Bars show the share of items in each set that point to the feature; many items name no feature, so shares do not sum to 100%. Error bars are one standard error of each share.",
+   "table_head": [
+    "Feature credited",
+    "Assassin's Creed",
+    "Strategy games"
+   ],
+   "table_rows": [
+    [
+     "Places and worlds to explore",
+     "29.2%",
+     "4.0%"
+    ],
+    [
+     "The story",
+     "21.1%",
+     "7.7%"
+    ],
+    [
+     "The characters",
+     "11.8%",
+     "2.8%"
+    ],
+    [
+     "The rules and systems",
+     "1.9%",
+     "41.9%"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "file": "fig07_accuracy_stance",
+   "group": "findings",
+   "title": "Players know the history is bent",
+   "takeaway": "Of the players who talk about accuracy, only 27% take the game at face value. The largest group knows the history is altered and values the game anyway.",
+   "caption": "FIGURE 7. The stance taken toward historical accuracy in the 1,885 items that address it. Each item has one stance, the one chosen by most of the coders who included it. The other 4,753 items do not discuss accuracy and are not shown. Exact counts are in the table.",
+   "table_head": [
+    "Stance",
+    "Items",
+    "Share"
+   ],
+   "table_rows": [
+    [
+     "Knows it is inaccurate, values it anyway",
+     "775",
+     "41.1%"
+    ],
+    [
+     "Takes the game as accurate",
+     "518",
+     "27.5%"
+    ],
+    [
+     "Calls the game misleading",
+     "336",
+     "17.8%"
+    ],
+    [
+     "Checked the facts independently",
+     "256",
+     "13.6%"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "file": "fig08_games_credited",
+   "group": "findings",
    "title": "The games players credit most often",
-   "caption": "FIGURE 3. The twelve game titles or series credited in the most items. A game is counted when at least two including coders recorded it; one item can credit several games, and an item naming a single Assassin's Creed title is counted under that title and under the series. The ranking reflects the search terms and communities sampled as well as the games themselves.",
+   "takeaway": "Assassin's Creed and the grand-strategy series account for most of the corpus, which reflects where the search looked as well as what players play.",
+   "caption": "FIGURE 8. The twelve game titles or series credited in the most items. A game is counted when at least two including coders recorded it; one item can credit several games, and an item naming a single Assassin's Creed title is counted under that title and under the series. The ranking reflects the search terms and communities sampled as well as the games themselves.",
    "table_head": [
     "Game or series",
     "Items"
@@ -170,9 +356,57 @@
    ]
   },
   {
-   "file": "fig4_evidence_by_platform",
+   "num": 9,
+   "file": "fig09_selection_flow",
+   "group": "corpus",
+   "title": "From retrieved posts to the released corpus",
+   "takeaway": "",
+   "caption": "FIGURE 9. Selection of items for the corpus. Solid boxes are the sets of items that remain after each step, and dashed boxes are the items removed at that step. Screening was done by one model; inclusion needed at least two of three independent model coders; verification removed items that at least two of three model verifiers judged not supported by the text. Counts are items (posts, comments, captions or tweets). A random audit of 300 screened-out items is reported in the methods document. No step involved human coding.",
+   "table_head": [
+    "Step",
+    "Items remaining",
+    "Removed at this step"
+   ],
+   "table_rows": [
+    [
+     "Retrieved items",
+     "184,774",
+     ""
+    ],
+    [
+     "Candidates",
+     "26,210",
+     "158,564"
+    ],
+    [
+     "Passed screening",
+     "13,196",
+     "13,014"
+    ],
+    [
+     "Included by coders",
+     "7,520",
+     "5,676"
+    ],
+    [
+     "Evidence verified",
+     "6,825",
+     "695"
+    ],
+    [
+     "Released corpus",
+     "6,638",
+     "187"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "file": "fig10_evidence_by_platform",
+   "group": "corpus",
    "title": "How the text supports the claim of learning, by platform",
-   "caption": "FIGURE 4. Evidence type of released items on each platform. Each item has one evidence type, the label given by at least two of three model verifiers: the text credits the game directly; the text makes a grounded judgement of the game's accuracy; the text shows prior interest or knowledge that the game built on; or the claim is clear only when read with its thread. Bars show shares within a platform, and n is the number of released items from that platform. Platforms were sampled differently, so the bars are not a like-for-like comparison of the platforms' users.",
+   "takeaway": "",
+   "caption": "FIGURE 10. Evidence type of released items on each platform. Each item has one evidence type, the label given by at least two of three model verifiers: the text credits the game directly; the text makes a grounded judgement of the game's accuracy; the text shows prior interest or knowledge that the game built on; or the claim is clear only when read with its thread. Bars show shares within a platform, and n is the number of released items from that platform. Platforms were sampled differently, so the bars are not a like-for-like comparison of the platforms' users.",
    "table_head": [
     "Platform",
     "n",
@@ -217,9 +451,12 @@
    ]
   },
   {
-   "file": "fig5_decision_model_vs_coders",
+   "num": 11,
+   "file": "fig11_decision_model_vs_coders",
+   "group": "corpus",
    "title": "An independent decision model tracks the coders' votes",
-   "caption": "FIGURE 5. Agreement between the three model coders and a fourth, independent decision model. Bars show the decision model's mean probability that an item meets the inclusion criterion (0 to 1), for the 13,196 coded items grouped by how many of the three coders included them. The vertical line marks the inclusion rule (at least two coders). The decision model saw the same de-identified text and none of the coders' decisions. Standard errors of the means are below 0.01 and are not drawn.",
+   "takeaway": "",
+   "caption": "FIGURE 11. Agreement between the three model coders and a fourth, independent decision model. Bars show the decision model's mean probability that an item meets the inclusion criterion (0 to 1), for the 13,196 coded items grouped by how many of the three coders included them. The vertical line marks the inclusion rule (at least two coders). The decision model saw the same de-identified text and none of the coders' decisions. Standard errors of the means are below 0.01 and are not drawn.",
    "table_head": [
     "Coders who included the item",
     "Items",
@@ -254,9 +491,12 @@
    ]
   },
   {
-   "file": "fig6_posting_year",
+   "num": 12,
+   "file": "fig12_posting_year",
+   "group": "corpus",
    "title": "When the items were posted",
-   "caption": "FIGURE 6. Year in which released items were posted, 2010 to 2026. Counts are items per calendar year; one item from 2009 is omitted. Items were collected in late 2026 through search services that favour recent and popular posts, so the rise over time reflects what search returns as much as how much players wrote.",
+   "takeaway": "",
+   "caption": "FIGURE 12. Year in which released items were posted, 2010 to 2026. Counts are items per calendar year; one item from 2009 is omitted. Items were collected in late 2026 through search services that favour recent and popular posts, so the rise over time reflects what search returns as much as how much players wrote.",
    "table_head": [
     "Year",
     "Items"
