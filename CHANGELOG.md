@@ -33,6 +33,11 @@
   on accuracy); figures renumbered 1 to 12. Page redesigned.
 - Archived at Zenodo from the v1.0 GitHub release: https://doi.org/10.5281/zenodo.25077402
   (all versions: https://doi.org/10.5281/zenodo.25077401).
+- After the release (2026-12-10, no change of version): in the full-text files the columns
+  `text`, `text_withheld`, `context_title`, `context_excerpt`, `evidence_quote` and `paraphrase`
+  now come straight after `item_id`, `platform`, `item_type` and `year`, so the file opens on the
+  post text. No value changed except the order of names inside `games_as_written` for 260 items,
+  which is now stable across rebuilds. The copy archived at Zenodo has the earlier column order.
 - Licences: CC BY 4.0 for codes, paraphrases and documentation; MIT for scripts. The text of each
   post remains its author's.
 

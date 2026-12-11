@@ -42,7 +42,7 @@ Only posts that were publicly visible without logging in, retrieved through thir
 | tier | location | contents | access |
 |---|---|---|---|
 | Codes only | `release/public/` | codes, paraphrases, pseudonymous ids, year, platform, subreddit; coder-level decisions; selection log | open; CC BY 4.0 |
-| Full text | `release/full/` | everything in the codes-only tier plus de-identified verbatim text, context titles, evidence quotes, month | open, under the terms of use above: research and teaching, no re-identification, no verbatim quotation |
+| Full text | `release/full/` | the post as written (`text`, the fifth column, with links, handles and e-mail addresses replaced by tokens), context titles, evidence quotes and month, followed by everything in the codes-only tier | open, under the terms of use above: research and teaching, no re-identification, no verbatim quotation |
 | Private | `private/` | linkage of corpus ids to platform ids, URLs and handles | not published; needed to honour removal requests and to audit |
 
 The raw responses in `data/raw/` contain handles and full text and belong with the private tier and are not published.

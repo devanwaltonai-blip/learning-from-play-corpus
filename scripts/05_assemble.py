@@ -163,7 +163,7 @@ for uid, it in cands.items():
     full = (it["title"] + "\n" if it.get("title") else "") + it["text"]
     raw_games = [g for x in inc for g in (x.get("games") or [])]
     keys = canon_games(raw_games, full + " " + (it.get("context_title") or ""))
-    rec["games_raw"] = sorted({g.strip() for g in raw_games if g.strip()}, key=str.lower)
+    rec["games_raw"] = sorted({g.strip() for g in raw_games if g.strip()}, key=lambda g: (g.lower(), g))
     rec["games"] = [GAME_NAMES.get(k, k) for k in keys]
     rec["game_keys"] = keys
     rec["quote"] = (a or {}).get("quote") or ""
@@ -453,6 +453,9 @@ def write_tier(recs, d, stem):
 
 stem = f"{NAME}_v{VERSION}"
 write_tier(public, PUBLIC, f"{stem}_public")
+# full-text tier: the post text and its context come first, so the file opens on what was said
+LEAD = ["item_id", "platform", "item_type", "year", "text", "text_withheld", "context_title", "context_excerpt", "evidence_quote", "paraphrase"]
+restricted = [{**{k: r[k] for k in LEAD}, **{k: v for k, v in r.items() if k not in LEAD}} for r in restricted]
 write_tier(restricted, RESTRICTED, f"{stem}_full")
 pd.DataFrame(linkage).to_csv(PRIVATE / f"{stem}_linkage_DO_NOT_SHARE.csv", index=False, encoding="utf-8-sig")
 

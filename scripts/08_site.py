@@ -123,7 +123,7 @@ findings = "".join(plate(FIGS[n]) for n in range(1, 9))
 build_figs = plate(FIGS[9], wide=True) + "".join(plate(FIGS[n]) for n in (10, 11, 12))
 
 FILES = [
-    (f"release/full/{STEM}_full.csv", "Full text", "One row per item: codes, paraphrase, de-identified text, thread context and evidence quote."),
+    (f"release/full/{STEM}_full.csv", "Full text", "One row per item. The post as written is in the column named text (the fifth column), followed by its thread context, the evidence quote, the paraphrase and all codes."),
     (f"release/full/{STEM}_full.jsonl", "Full text", "The same, with list-valued codes as arrays."),
     (f"release/full/{STEM}_full.parquet", "Full text", "The same, typed, for pandas, R arrow and DuckDB."),
     (f"release/public/{STEM}_public.csv", "Codes only", "Codes and paraphrases with no verbatim text. Also as .jsonl and .parquet."),
@@ -301,7 +301,7 @@ page = f"""<!doctype html>
 </div></section>
 
 <section id="data"><div class="wrap">{head(5, "Data", "Download")}
-<div class="body prose"><p>The corpus comes in two tiers. The full-text tier has the de-identified text of each post. The codes-only tier has the same items and codes with a paraphrase in place of the text, for uses that do not need the wording.</p></div>
+<div class="body prose"><p>The corpus comes in two tiers. The full-text tier has what each author wrote, in the <code>text</code> column, with links, handles and e-mail addresses replaced by tokens. The codes-only tier has the same items and codes with a paraphrase in place of the text, for uses that do not need the wording.</p></div>
 <div style="margin-top:28px">{files}</div>
 <pre>import pandas as pd
 lfp = pd.read_csv("{SITE}release/full/{STEM}_full.csv")
